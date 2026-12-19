@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>David Ha - Resume</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+<header>
+  <h1>DAVID HA</h1>
+  <div class="contact" aria-hidden="true"></div>
+</header>
+
+<section>
+  <h2>WORK EXPERIENCE</h2>
+  <div class="row"><h3>IT Support Specialist<span>, Canacre USA - Houston, TX</span></h3><p>March 2023 – June 2026</p></div>
+  <ul>
+    <li>Automated employee offboarding via a PowerShell script that disabled their AD account, moved it to the disabled users’ OU, removed calendar events and revoked shared mailbox access.</li>
+    <li>Migrated a ~400 GB on-premises network share to Azure Files using AzCopy and updated the Group Policy drive mapping to the new path, as part of the company’s move to a full cloud environment.</li>
+    <li>Created and maintained VMware and Azure Virtual Machines, configuring Azure Monitor to alert the IT team to any abnormal utilization and outages.</li>
+    <li>Performed file restoration testing in Veeam for SOX IT audits and fulfilled file recovery requests for network files.</li>
+    <li>Led the MDM migration from MobileIron to Intune for ~50 users with company-issued iOS or Android devices and wrote a step-by-step guide that enabled over 90% of users to migrate their own device, reducing IT overhead.</li>
+    <li>Provisioned and managed the U.S. division’s laptops using SCCM and, later, Windows Autopilot and Intune.</li>
+    <li>Provided Tier 1 and Tier 2 support to ~150 employees, resolving 3–10 tickets daily, and documenting root causes and resolutions to improve efficiency with future tickets.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>CERTIFICATIONS</h2>
+  <ul>
+    <li>Cisco CCNA, CompTIA Network+, Microsoft AZ-900, CompTIA A+</li>
+  </ul>
+</section>
+
+<section>
+  <h2>PROJECTS</h2>
+  <div class="row"><h3>Hybrid Active Directory and Entra ID Home Lab<span>, Personal Project</span></h3><p><a href="https://github.com/davidha145/Hybrid-AD-Home-Lab">github.com/davidha145/Hybrid-AD-Home-Lab</a></p></div>
+  <ul>
+    <li>Built an Active Directory domain with DHCP on a Windows Server 2025 VM and a Windows 11 client VM hosted on an Unraid server.</li>
+    <li>Set up NAT on the Windows Server to give the Windows 11 VM internet access and created Group Policy Objects.</li>
+    <li>Synced the domain to Microsoft Entra ID with Entra Cloud Sync and hybrid joined the Windows 11 client.</li>
+    <li>Enrolled the client in Intune, built a compliance policy, a Conditional Access policy, and set up SSO to Salesforce.</li>
+  </ul>
+  <div class="row"><h3>Azure Static Website Deployment<span>, Personal Project</span></h3><p><a href="https://github.com/davidha145/Static-Website">github.com/davidha145/Static-Website</a></p></div>
+  <ul>
+    <li>Hosted a static resume website using Azure Storage with a custom domain (<a href="https://www.davidha.fyi/">davidha.fyi</a>), utilizing Cloudflare for its DNS, CDN, and HTTPS features.</li>
+    <li>Set up Azure Service Health to alert for outages and Azure Application Insights to monitor for site downtime.</li>
+  </ul>
+  <div class="row"><h3>Windows 365 Cloud PC Evaluation (POC)<span>, Canacre USA</span></h3></div>
+  <ul>
+    <li>Researched and tested Windows 365 Cloud PCs as a lower-cost alternative to company-issued laptops.</li>
+    <li>Identified potential use cases for BYOD contractors and land agents using an iPad with a keyboard case.</li>
+    <li>Estimated $2,000 in savings per user in the first six months of use compared to the cost of a new laptop and presented all findings to the IT director.</li>
+  </ul>
+</section>
+
+<section>
+  <h2>EDUCATION</h2>
+  <div class="row"><p><strong>Sam Houston State University</strong> – Bachelor of Science in Criminal Justice</p><p>May 2018</p></div>
+</section>
+</main>
+</body>
+</html>
