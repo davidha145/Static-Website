@@ -5,6 +5,16 @@ This is my project to leverage Azure in hosting a static website that displays m
 **I will be using a modified version of my Resume with my personal information removed**
  
 ---
+
+## Table of contents
+
+1. [Initial Setup](#1-Initial-Setup)
+2. [Cloudflare and Completion](#2-Cloudflare-and-Completion)
+3. [Monitoring setup and final thoughts](#3-Monitoring-setup-and-final-thoughts)
+
+---
+
+## 1. Initial Setup
  
 <img width="1706" height="600" alt="Screenshot 2026-12-13 233857" src="https://github.com/user-attachments/assets/0076f32a-10fd-4ee2-85a6-00e7cd74a504" />
  
@@ -21,7 +31,11 @@ This is my project to leverage Azure in hosting a static website that displays m
 <img width="1694" height="577" alt="Screenshot 2026-12-13 233602" src="https://github.com/user-attachments/assets/5a7f3e16-4b27-4372-89d8-961d5332a7bf" />
  
 4. Files are uploaded.
- 
+   
+---
+
+## 2. Cloudflare and Completion
+
 <img width="1683" height="1204" alt="Screenshot 2026-12-13 233353" src="https://github.com/user-attachments/assets/8cc8adfc-2bfc-4bb3-a364-907289a915cb" />
 <img width="1689" height="1213" alt="Screenshot 2026-12-13 233418" src="https://github.com/user-attachments/assets/22357f53-dfd1-42f2-b98d-f994603111cf" />
 <img width="1685" height="1001" alt="image" src="https://github.com/user-attachments/assets/cd3a902c-9792-4c52-87b4-96ba853751c2" />
@@ -35,15 +49,20 @@ This is my project to leverage Azure in hosting a static website that displays m
 6. Went into the Storage Account > Networking and entered the custom domain.
  
 <img width="1710" height="1427" alt="Screenshot 2026-12-18 202249" src="https://github.com/user-attachments/assets/6beaa2c4-f16d-41de-869f-0bf3a20b0d50" />
- 
+
+---
+
+## 3. Monitoring setup and final thoughts
+
 7. Custom domain works and the Resume is appearing properly.
  
 <img width="1171" height="727" alt="Screenshot 2026-12-16 142724" src="https://github.com/user-attachments/assets/5072a7b9-9964-4424-9e11-b638180e4a0f" />
 <img width="1438" height="489" alt="image" src="https://github.com/user-attachments/assets/6b629595-474d-44bc-a84c-b939e91252ae" />
 <img width="1174" height="729" alt="Screenshot 2026-12-16 143218" src="https://github.com/user-attachments/assets/0f28f941-9926-4a33-87c8-d4366aeb6ae2" />
- 
+
+
 8. Now the availability monitoring is turned on, changed the URL to test and confirmed the alerts are working. Changed back the URL and received the notification that it has been resolved.
  
 9. Done! [www.davidha.fyi](https://www.davidha.fyi)
 
-An issue a ran into was on step 6, Azure couldn't verify the domain. I double-checked the CNAME DNS record for any typos but it was fine. Turns out the fix was to change the CNAME record's proxy status from "proxied" to "DNS Only". With it set to proxied Cloudflare was hidding the real CNAME so Azure could never verify. Once set to DNS Only and giving it a few minutes, Azure could then verify and I then was able to change it back to proxied.
+An issue a ran into was on step 6, Azure couldn't verify the domain. I double-checked the CNAME DNS record for any typos but it was fine. Turns out the fix was to change the CNAME record's proxy status from "proxied" to "DNS Only". With it set to proxied Cloudflare was hiding the real CNAME so Azure could never verify. Once set to DNS Only and giving it a few minutes, Azure could then verify and I then was able to change it back to proxied.
