@@ -49,12 +49,11 @@ This is my project to leverage Azure in hosting a static website that displays m
 6. Went into the Storage Account > Networking and entered the custom domain.
  
 <img width="1710" height="1427" alt="Screenshot 2026-12-18 202249" src="https://github.com/user-attachments/assets/6beaa2c4-f16d-41de-869f-0bf3a20b0d50" />
-
+7. Custom domain works and the Resume is appearing properly.
 ---
 
 ## 3. Monitoring setup and final thoughts
 
-7. Custom domain works and the Resume is appearing properly.
  
 <img width="1171" height="727" alt="Screenshot 2026-12-16 142724" src="https://github.com/user-attachments/assets/5072a7b9-9964-4424-9e11-b638180e4a0f" />
 <img width="1438" height="489" alt="image" src="https://github.com/user-attachments/assets/6b629595-474d-44bc-a84c-b939e91252ae" />
