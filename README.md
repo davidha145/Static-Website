@@ -50,6 +50,7 @@ This is my project to leverage Azure in hosting a static website that displays m
  
 <img width="1710" height="1427" alt="Screenshot 2026-12-18 202249" src="https://github.com/user-attachments/assets/6beaa2c4-f16d-41de-869f-0bf3a20b0d50" />
 7. Custom domain works and the Resume is appearing properly.
+
 ---
 
 ## 3. Monitoring setup and final thoughts
