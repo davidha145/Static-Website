@@ -1,6 +1,6 @@
 # Static-Website
  
-This is my project to leverage Azure in hosting a static website that displays my resume. This achieved having an easy-to-access web version of my Resume and also gives me more experience with Azure and Cloudflare
+This is my project to leverage Azure in hosting a static website that displays my resume. This achieved having an easy-to-access web version of my Resume and also gives me more experience with Azure and Cloudflare.
  
 **I will be using a modified version of my Resume with my personal information removed**
  
