@@ -26,7 +26,7 @@ This is my project to leverage Azure in hosting a static website that displays m
 <img width="1689" height="1213" alt="Screenshot 2026-12-13 233418" src="https://github.com/user-attachments/assets/22357f53-dfd1-42f2-b98d-f994603111cf" />
 <img width="1685" height="1001" alt="image" src="https://github.com/user-attachments/assets/cd3a902c-9792-4c52-87b4-96ba853751c2" />
  
-5. Purchased a domain, created the DNS records. CNAME to point the Azure domain name to [www.davidha.fyi](https://www.davidha.fyi) and an A record so davidha.fyi can be entered without the www . Both records are proxied to take advantage of Cloudflare's caching and performance, set SSL to strict, and enabled Cloudflare Turnstile to help filter out bots.
+5. Purchased a domain and created the DNS records. CNAME to point the Azure domain name to [www.davidha.fyi](https://www.davidha.fyi) and an A record so davidha.fyi can be entered without the www . Both records are proxied to take advantage of Cloudflare's caching and performance, set SSL to strict, and enabled Cloudflare Turnstile to help filter out bots.
  
     **(Why I chose Cloudflare over Azure Front Door was mainly due to cost. Azure Front Door is approx. $35/month while Cloudflare has a free tier. Perfect for home lab project like mine.)**
  
