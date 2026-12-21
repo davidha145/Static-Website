@@ -17,20 +17,20 @@ This is my project to leverage Azure in hosting a static website that displays m
 ## 1. Initial Setup
  
 <img width="1706" height="600" alt="Screenshot 2026-12-13 233857" src="https://github.com/user-attachments/assets/0076f32a-10fd-4ee2-85a6-00e7cd74a504" />
- 
-1. Exported my Resume as a HTML file and used AI to create a CSS to replicate the look of my Resume in its PDF form. Created a quick 404 error page in MS Word and exported that also to HTML. No CSS as I did not care about the styling.
+
+a. Exported my Resume as a HTML file and used AI to create a CSS to replicate the look of my Resume in its PDF form. Created a quick 404 error page in MS Word and exported that also to HTML. No CSS as I did not care about the styling.
  
 <img width="1707" height="1144" alt="Screenshot 2026-12-13 191740" src="https://github.com/user-attachments/assets/85b43711-d256-4eed-829b-217bedea2b20" />
- 
-2. Storage account is created and Static Website is enabled. Entered the [index document name](index.html) and the [Error document path](404.html).
+
+ b. Storage account is created and Static Website is enabled. Entered the [index document name](index.html) and the [Error document path](404.html).
  
 <img width="1704" height="308" alt="Screenshot 2026-12-13 191810" src="https://github.com/user-attachments/assets/1c5accef-1450-401a-880e-ce4aba4fba4e" />
- 
-3. Website is up, just need to upload the index and error document. URL will be cleaned up with a custom domain name that I purchased.
+
+ c. Website is up, just need to upload the index and error document. URL will be cleaned up with a custom domain name that I purchased.
  
 <img width="1694" height="577" alt="Screenshot 2026-12-13 233602" src="https://github.com/user-attachments/assets/5a7f3e16-4b27-4372-89d8-961d5332a7bf" />
- 
-4. Files are uploaded.
+
+ d. Files are uploaded.
    
 ---
 
@@ -39,17 +39,18 @@ This is my project to leverage Azure in hosting a static website that displays m
 <img width="1683" height="1204" alt="Screenshot 2026-12-13 233353" src="https://github.com/user-attachments/assets/8cc8adfc-2bfc-4bb3-a364-907289a915cb" />
 <img width="1689" height="1213" alt="Screenshot 2026-12-13 233418" src="https://github.com/user-attachments/assets/22357f53-dfd1-42f2-b98d-f994603111cf" />
 <img width="1685" height="1001" alt="image" src="https://github.com/user-attachments/assets/cd3a902c-9792-4c52-87b4-96ba853751c2" />
+
+ a. Purchased a domain and created the DNS records. CNAME to point the Azure domain name to [www.davidha.fyi](https://www.davidha.fyi) and an A record so davidha.fyi can be entered without the www . Both records are proxied to take advantage of Cloudflare's caching and performance, set SSL to strict, and enabled Cloudflare Turnstile to help filter out bots.
  
-5. Purchased a domain and created the DNS records. CNAME to point the Azure domain name to [www.davidha.fyi](https://www.davidha.fyi) and an A record so davidha.fyi can be entered without the www . Both records are proxied to take advantage of Cloudflare's caching and performance, set SSL to strict, and enabled Cloudflare Turnstile to help filter out bots.
- 
-    **(Why I chose Cloudflare over Azure Front Door was mainly due to cost. Azure Front Door is approx. $35/month while Cloudflare has a free tier. Perfect for home lab project like mine.)**
+   **(Why I chose Cloudflare over Azure Front Door was mainly due to cost. Azure Front Door is approx. $35/month while Cloudflare has a free tier. Perfect for home lab project like mine.)**
  
 <img width="1685" height="1046" alt="Screenshot 2026-12-13 233513" src="https://github.com/user-attachments/assets/f939b3d8-421b-4366-a062-8cb087a4a03c" />
- 
-6. Went into the Storage Account > Networking and entered the custom domain.
+
+ b. Went into the Storage Account > Networking and entered the custom domain.
  
 <img width="1710" height="1427" alt="Screenshot 2026-12-18 202249" src="https://github.com/user-attachments/assets/6beaa2c4-f16d-41de-869f-0bf3a20b0d50" />
-7. Custom domain works and the Resume is appearing properly.
+
+c. Custom domain works and the Resume is appearing properly.
 
 ---
 
@@ -60,9 +61,8 @@ This is my project to leverage Azure in hosting a static website that displays m
 <img width="1438" height="489" alt="image" src="https://github.com/user-attachments/assets/6b629595-474d-44bc-a84c-b939e91252ae" />
 <img width="1174" height="729" alt="Screenshot 2026-12-16 143218" src="https://github.com/user-attachments/assets/0f28f941-9926-4a33-87c8-d4366aeb6ae2" />
 
-
-8. Now the availability monitoring is turned on, changed the URL to test and confirmed the alerts are working. Changed back the URL and received the notification that it has been resolved.
+a. Now the availability monitoring is turned on, changed the URL to test and confirmed the alerts are working. Changed back the URL and received the notification that it has been resolved.
  
-9. Done! [www.davidha.fyi](https://www.davidha.fyi)
+b. Done! [www.davidha.fyi](https://www.davidha.fyi)
 
-An issue a ran into was on step 6, Azure couldn't verify the domain. I double-checked the CNAME DNS record for any typos but it was fine. Turns out the fix was to change the CNAME record's proxy status from "proxied" to "DNS Only". With it set to proxied Cloudflare was hiding the real CNAME so Azure could never verify. Once set to DNS Only and giving it a few minutes, Azure could then verify and I then was able to change it back to proxied.
+c. An issue a ran into was on step 6, Azure couldn't verify the domain. I double-checked the CNAME DNS record for any typos but it was fine. Turns out the fix was to change the CNAME record's proxy status from "proxied" to "DNS Only". With it set to proxied Cloudflare was hiding the real CNAME so Azure could never verify. Once set to DNS Only and giving it a few minutes, Azure could then verify and I then was able to change it back to proxied.
