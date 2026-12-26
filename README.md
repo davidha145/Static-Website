@@ -11,7 +11,7 @@ This is my project to leverage Azure in hosting a static website that displays m
 1. [Initial Setup](#1-Initial-Setup)
 2. [Cloudflare and Completion](#2-Cloudflare-and-Completion)
 3. [Monitoring setup and final thoughts](#3-Monitoring-setup-and-final-thoughts)
-
+4. [CI/CD](#4-CI/CD)
 ---
 
 ## 1. Initial Setup
@@ -63,6 +63,22 @@ c. Custom domain works and the Resume is appearing properly.
 
 a. Now the availability monitoring is turned on, changed the URL to test and confirmed the alerts are working. Changed back the URL and received the notification that it has been resolved.
  
-b. Done! [www.davidha.fyi](https://www.davidha.fyi)
+b. [www.davidha.fyi](https://www.davidha.fyi)
 
 c. An issue a ran into was on step 6, Azure couldn't verify the domain. I double-checked the CNAME DNS record for any typos but it was fine. Turns out the fix was to change the CNAME record's proxy status from "proxied" to "DNS Only". With it set to proxied Cloudflare was hiding the real CNAME so Azure could never verify. Once set to DNS Only and giving it a few minutes, Azure could then verify and I then was able to change it back to proxied.
+
+---
+
+## 4. CI/CD
+
+<img width="1702" height="731" alt="Screenshot 2026-12-26 174751" src="https://github.com/user-attachments/assets/4c451e32-a314-49f3-8936-0604650ea5e8" />
+a. To automate deployment so I don't have to upload the file to Azure, then Github, and then purge the Cloudflare cache. Created the App registration in Azure and named in 'github static website'.
+
+
+<img width="1705" height="592" alt="Screenshot 2026-12-26 174836" src="https://github.com/user-attachments/assets/9903312d-5376-4d12-8791-06fe59053794" />
+b. Created the API token in Cloudflare for the automated cache purge.  
+
+
+<img width="1704" height="704" alt="Screenshot 2026-12-26 173344" src="https://github.com/user-attachments/assets/8116f8f9-8783-4979-9185-5edccad635a0" />
+c. Created the action in Github, ran the workflow manually, and show a green check mark for success.
+
