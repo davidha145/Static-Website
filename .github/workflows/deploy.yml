@@ -1,0 +1,53 @@
+name: Deploy website to Azure Storage
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - '*.html'
+      - '*.css'
+  workflow_dispatch:
+
+permissions:
+  id-token: write
+  contents: read
+
+env:
+  STORAGE_ACCOUNT: dhasresumetorageaccount
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Sign in to Azure
+        uses: azure/login@v2
+        with:
+          client-id: ${{ secrets.AZURE_CLIENT_ID }}
+          tenant-id: ${{ secrets.AZURE_TENANT_ID }}
+          subscription-id: ${{ secrets.AZURE_SUBSCRIPTION_ID }}
+
+      - name: Upload site files to $web
+        run: |
+          for pattern in '*.html' '*.css'; do
+            az storage blob upload-batch \
+              --account-name "$STORAGE_ACCOUNT" \
+              --auth-mode login \
+              --destination '$web' \
+              --source . \
+              --pattern "$pattern" \
+              --overwrite
+          done
+
+      - name: Purge Cloudflare cache
+        run: |
+          curl -fsS -X POST \
+            "https://api.cloudflare.com/client/v4/zones/${{ secrets.CLOUDFLARE_ZONE_ID }}/purge_cache" \
+            -H "Authorization: Bearer ${{ secrets.CLOUDFLARE_API_TOKEN }}" \
+            -H "Content-Type: application/json" \
+            --data '{"purge_everything":true}'
+
+      - name: Sign out of Azure
+        if: always()
+        run: az logout
