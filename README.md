@@ -65,7 +65,7 @@ a. Now the availability monitoring is turned on, changed the URL to test and con
  
 b. [www.davidha.fyi](https://www.davidha.fyi)
 
-c. An issue a ran into was on step 6, Azure couldn't verify the domain. I double-checked the CNAME DNS record for any typos but it was fine. Turns out the fix was to change the CNAME record's proxy status from "proxied" to "DNS Only". With it set to proxied Cloudflare was hiding the real CNAME so Azure could never verify. Once set to DNS Only and giving it a few minutes, Azure could then verify and I then was able to change it back to proxied.
+c. An issue a ran into was on step 2a, Azure couldn't verify the domain. I double-checked the CNAME DNS record for any typos but it was fine. Turns out the fix was to change the CNAME record's proxy status from "proxied" to "DNS Only". With it set to proxied Cloudflare was hiding the real CNAME so Azure could never verify. Once set to DNS Only and giving it a few minutes, Azure could then verify and I then was able to change it back to proxied.
 
 ---
 
