@@ -1,323 +1,67 @@
-<html>
-
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<meta http-equiv=Content-Type content="text/html; charset=windows-1252">
-<meta name=Generator content="Microsoft Word 15 (filtered)">
-<title>Microsoft Word.docx</title>
-<style>
-<!--
- /* Font Definitions */
- @font-face
-	{font-family:Wingdings;
-	panose-1:5 0 0 0 0 0 0 0 0 0;}
-@font-face
-	{font-family:"Cambria Math";
-	panose-1:2 4 5 3 5 4 6 3 2 4;}
-@font-face
-	{font-family:Calibri;
-	panose-1:2 15 5 2 2 2 4 3 2 4;}
- /* Style Definitions */
- p.MsoNormal, li.MsoNormal, div.MsoNormal
-	{margin:0in;
-	text-autospace:none;
-	font-size:11.0pt;
-	font-family:"Arial",sans-serif;}
-h1
-	{mso-style-link:"Heading 1 Char";
-	margin-top:4.6pt;
-	margin-right:0in;
-	margin-bottom:0in;
-	margin-left:6.0pt;
-	text-autospace:none;
-	font-size:11.0pt;
-	font-family:"Arial",sans-serif;}
-p.MsoHeader, li.MsoHeader, div.MsoHeader
-	{mso-style-link:"Header Char";
-	margin:0in;
-	text-autospace:none;
-	font-size:11.0pt;
-	font-family:"Arial",sans-serif;}
-p.MsoTitle, li.MsoTitle, div.MsoTitle
-	{margin-top:1.65pt;
-	margin-right:69.65pt;
-	margin-bottom:0in;
-	margin-left:63.15pt;
-	text-align:center;
-	text-autospace:none;
-	font-size:28.0pt;
-	font-family:"Times New Roman",serif;}
-p.MsoBodyText, li.MsoBodyText, div.MsoBodyText
-	{mso-style-link:"Body Text Char";
-	margin:0in;
-	text-autospace:none;
-	font-size:10.0pt;
-	font-family:"Arial",sans-serif;}
-a:link, span.MsoHyperlink
-	{color:blue;
-	text-decoration:underline;}
-span.HeaderChar
-	{mso-style-name:"Header Char";
-	mso-style-link:Header;
-	font-family:"Arial",sans-serif;}
-p.Bullets, li.Bullets, div.Bullets
-	{mso-style-name:Bullets;
-	margin-top:0in;
-	margin-right:0in;
-	margin-bottom:0in;
-	margin-left:.25in;
-	text-indent:-.2in;
-	font-size:10.0pt;
-	font-family:"Calibri",sans-serif;
-	color:#595959;}
-span.Heading1Char
-	{mso-style-name:"Heading 1 Char";
-	mso-style-link:"Heading 1";
-	font-family:"Arial",sans-serif;
-	font-weight:bold;}
-span.BodyTextChar
-	{mso-style-name:"Body Text Char";
-	mso-style-link:"Body Text";
-	font-family:"Arial",sans-serif;}
-.MsoChpDefault
-	{font-family:"Calibri",sans-serif;}
-.MsoPapDefault
-	{text-autospace:none;}
- /* Page Definitions */
- @page WordSection1
-	{size:8.5in 11.0in;
-	margin:.6in .6in .6in .6in;}
-div.WordSection1
-	{page:WordSection1;}
- /* List Definitions */
- ol
-	{margin-bottom:0in;}
-ul
-	{margin-bottom:0in;}
--->
-</style>
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>David Ha - Resume</title>
+<link rel="stylesheet" href="styles.css">
 </head>
+<body>
+<main>
+<header>
+  <h1>DAVID HA</h1>
+  <div class="contact" aria-hidden="true"></div>
+</header>
 
-<body lang=EN-US link=blue vlink=purple style='word-wrap:break-word'>
+<section>
+  <h2>WORK EXPERIENCE</h2>
+  <div class="row"><h3>IT Support Specialist<span>, Canacre USA - Houston, TX</span></h3><p>March 2023 â€“ June 2026</p></div>
+  <ul>
+    <li>Automated employee offboarding via a PowerShell script that disabled the userâ€™s AD account, moved it to the disabled usersâ€™ OU, deleted calendar events and revoked shared mailbox access.</li>
+    <li>Migrated a ~400 GB on-prem network share to Azure Files using AzCopy and updated the Group Policy drive mapping to the new path, as part of the companyâ€™s move to a full cloud environment.</li>
+    <li>Led the MDM migration from MobileIron to Intune for ~60 users with company-issued iOS or Android devices and wrote a step-by-step guide that enabled over 90% of users to migrate their own device, reducing IT overhead.</li>
+    <li>Evaluated Windows 365 Cloud PCs as a cheaper alternative to laptops for BYOD contractors and iPad-equipped land agents, projected ~$2,000/user in the first 6 months in savings, and presented findings to leadership.</li>
+    <li>Performed file restoration testing in Veeam and verified user access controls, satisfying the quarterly SOX audits.</li>
+    <li>Created and maintained VMware and Azure VMs, using Azure Monitor to alert IT to outages and resource spikes.</li>
+    <li>Provided Tier 1 and Tier 2 support to ~150 employees, resolving 3â€“10 tickets daily, and documenting root causes and resolutions to improve efficiency with future tickets.</li>
+  </ul>
+</section>
 
-<div class=WordSection1>
+<section>
+  <h2>CERTIFICATIONS</h2>
+  <ul>
+    <li>Cisco CCNA, CompTIA Network+, Microsoft AZ-900, CompTIA A+</li>
+  </ul>
+</section>
 
-<p class=MsoTitle style='margin-top:1.65pt;margin-right:-.9pt;margin-bottom:
-0in;margin-left:0in;margin-bottom:.0001pt'><span style='font-size:36.0pt'>DAVID
-HA</span></p>
+<section>
+  <h2>PROJECTS</h2>
+  <div class="row"><h3>Hybrid Active Directory and Entra ID Home Lab<span>, Personal Project</span></h3><p><a href="https://github.com/davidha145/Hybrid-AD-Home-Lab">github.com/davidha145/Hybrid-AD-Home-Lab</a></p></div>
+  <ul>
+    <li>Built an AD DS with DHCP on a Windows Server 2025 VM and a Windows 11 VM hosted on an Unraid server.</li>
+    <li>Set up NAT on the Windows Server to give the Windows 11 VM internet access and created Group Policy Objects.</li>
+    <li>Synced the domain to Microsoft Entra ID with Entra Cloud Sync and hybrid joined the Windows 11 client.</li>
+    <li>Enrolled the client in Intune, built a compliance policy, a Conditional Access policy, and set up SSO to Salesforce.</li>
+  </ul>
+  <div class="row"><h3>Azure Static Website Deployment<span>, Personal Project</span></h3><p><a href="https://github.com/davidha145/Static-Website">github.com/davidha145/Static-Website</a></p></div>
+  <ul>
+    <li>Hosted a static resume website using Azure Storage with a custom domain (<a href="https://www.davidha.fyi/">davidha.fyi</a>) and utilized Cloudflare for its DNS, CDN, Turnstile, and HTTPS features.</li>
+    <li>Set up Azure Service Health to alert for outages and Azure Application Insights to monitor for site downtime.</li>
+    <li>Built a CI/CD pipeline using GitHub Actions that deploys HTML and CSS file changes to the Azure Storage Account container and purges the Cloudflare cache.</li>
+  </ul>
+</section>
 
-<div style='border:solid #404040 3.0pt;padding:1.0pt 4.0pt 1.0pt 4.0pt;
-background:#404040;margin-left:0in;margin-right:.3pt'>
+<section>
+  <h2>EDUCATION</h2>
+  <div class="row"><p><strong>Sam Houston State University</strong> â€“ Bachelor of Science in Criminal Justice</p><p>May 2018</p></div>
+</section>
 
-<p class=MsoBodyText align=center style='margin-top:4.25pt;text-align:center;
-background:#404040;border:none;padding:0in'><span style='font-size:10.5pt;
-font-family:"Calibri",sans-serif;color:white;letter-spacing:.5pt'> </span></p>
-
-</div>
-
-<div style='border:none;border-bottom:solid #595959 1.0pt;padding:0in 0in 1.0pt 0in'>
-
-<p class=MsoNormal style='border:none;padding:0in'><b><span style='font-family:
-"Calibri",sans-serif;color:#595959'>&nbsp;</span></b></p>
-
-<p class=MsoNormal style='border:none;padding:0in'><span style='font-size:12.0pt;
-font-family:"Calibri",sans-serif'>WORK EXPERIENCE</span></p>
-
-</div>
-
-<p class=MsoNormal><span style='font-size:10.0pt;font-family:"Calibri",sans-serif;
-font-variant:small-caps'>&nbsp;</span></p>
-
-<p class=MsoNormal style='line-height:115%'><b><span style='font-size:10.5pt;
-line-height:115%;font-family:"Calibri",sans-serif'>IT Support Specialist</span></b><span
-style='font-size:10.5pt;line-height:115%;font-family:"Calibri",sans-serif'>,</span><b><span
-style='font-size:10.5pt;line-height:115%;font-family:"Calibri",sans-serif'> </span></b><span
-style='font-size:10.5pt;line-height:115%;font-family:"Calibri",sans-serif'>Canacre
-USA - Houston, TX</span><span style='font-size:10.5pt;line-height:115%;
-font-family:"Calibri",sans-serif'>                                                                                               March
-2023 – June 2026</span></p>
-
-<p class=Bullets style='margin-left:.45in'><span style='font-size:7.5pt;
-font-family:Symbol;color:windowtext'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><span style='font-size:10.5pt;color:windowtext'>Automated
-employee offboarding via a PowerShell script that disabled the user’s AD
-account, moved it to the disabled users’ OU, deleted calendar events and revoked
-shared mailbox access. </span></p>
-
-<p class=Bullets style='margin-left:.45in'><span style='font-size:7.5pt;
-font-family:Symbol;color:windowtext'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><span style='font-size:10.5pt;color:windowtext'>Migrated a ~400
-GB on-prem network share to Azure Files using AzCopy and updated the Group
-Policy drive mapping to the new path, as part of the company’s move to a full cloud
-environment.</span></p>
-
-<p class=Bullets style='margin-left:.45in'><span style='font-size:7.5pt;
-font-family:Symbol;color:windowtext'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><span style='font-size:10.5pt;color:windowtext'>Led the MDM
-migration from MobileIron to Intune for ~60 users with company-issued iOS or
-Android devices and wrote a step-by-step guide that enabled over 90% of users
-to migrate their own device, reducing IT overhead.</span></p>
-
-<p class=Bullets style='margin-left:.45in'><span style='font-size:7.5pt;
-font-family:Symbol;color:windowtext'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><span style='font-size:10.5pt;color:windowtext'>Evaluated Windows
-365 Cloud PCs as a cheaper alternative to laptops for BYOD contractors and
-iPad-equipped land agents, projected ~$2,000/user in the first 6 months in
-savings, and presented findings to leadership.</span></p>
-
-<p class=Bullets style='margin-left:.45in'><span style='font-size:7.5pt;
-font-family:Symbol;color:windowtext'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><span style='font-size:10.5pt;color:windowtext'>Performed file
-restoration testing in Veeam and verified user access controls, satisfying the quarterly
-SOX audits.</span></p>
-
-<p class=Bullets style='margin-left:.45in'><span style='font-size:7.5pt;
-font-family:Symbol;color:windowtext'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><span style='font-size:10.5pt;color:windowtext'>Created and
-maintained VMware and Azure VMs, using Azure Monitor to alert IT to outages and
-resource spikes.</span></p>
-
-<p class=Bullets style='margin-left:.45in'><span style='font-size:7.5pt;
-font-family:Symbol;color:windowtext'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><span style='font-size:10.5pt;color:windowtext'>Provided Tier 1 and
-Tier 2 support to ~150 employees, resolving 3–10 tickets daily, and documenting
-root causes and resolutions to improve efficiency with future tickets.</span></p>
-
-<p class=Bullets style='margin-left:0in;text-indent:0in'><span
-style='color:windowtext'>&nbsp;</span></p>
-
-<div style='border:none;border-bottom:solid black 1.0pt;padding:0in 0in 1.0pt 0in'>
-
-<h1 style='margin:0in;margin-bottom:.0001pt;border:none;padding:0in'><span
-style='font-size:12.0pt;font-family:"Calibri",sans-serif;font-weight:normal'>CERTIFICATIONS</span></h1>
-
-</div>
-
-<p class=MsoBodyText style='margin-right:10.1pt'><span style='font-family:"Calibri",sans-serif'>&nbsp;</span></p>
-
-<p class=Bullets style='margin-left:.45in'><span style='font-size:7.5pt;
-font-family:Symbol;color:windowtext'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><span style='font-size:10.5pt;color:windowtext'>Cisco CCNA,
-CompTIA Network+, Microsoft AZ-900, CompTIA A+</span></p>
-
-<div style='border:none;border-bottom:solid #595959 1.0pt;padding:0in 0in 1.0pt 0in'>
-
-<p class=MsoNormal style='border:none;padding:0in'><b><span style='font-family:
-"Calibri",sans-serif'>&nbsp;</span></b></p>
-
-<p class=MsoNormal style='border:none;padding:0in'><span style='font-size:12.0pt;
-font-family:"Calibri",sans-serif'>PROJECTS</span></p>
-
-</div>
-
-<p class=Bullets style='margin-left:0in;text-indent:0in'><span
-style='color:windowtext'>&nbsp;</span></p>
-
-<p class=MsoNormal style='line-height:115%'><b><span style='font-size:10.5pt;
-line-height:115%;font-family:"Calibri",sans-serif'>Hybrid Active Directory and
-Entra ID Home Lab</span></b><span style='font-size:10.5pt;line-height:115%;
-font-family:"Calibri",sans-serif'>,</span><span style='font-size:10.5pt;
-line-height:115%;font-family:"Calibri",sans-serif'> Personal Project                       </span><a
-href="https://github.com/davidha145/Hybrid-AD-Home-Lab"><span style='font-size:
-10.5pt;line-height:115%;font-family:"Calibri",sans-serif;color:windowtext;
-text-decoration:none'>github.com/davidha145/Hybrid-AD-Home-Lab</span></a></p>
-
-<p class=Bullets style='margin-left:.45in'><span style='font-size:7.5pt;
-font-family:Symbol;color:windowtext'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><span style='font-size:10.5pt;color:windowtext'>Built an AD DS
-with DHCP on a Windows Server 2025 VM and a Windows 11 VM hosted on an Unraid
-server.</span></p>
-
-<p class=Bullets style='margin-left:.45in'><span style='font-size:7.5pt;
-font-family:Symbol;color:windowtext'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><span style='font-size:10.5pt;color:windowtext'>Set up NAT on the
-Windows Server to give the Windows 11 VM internet access and created Group
-Policy Objects.</span></p>
-
-<p class=Bullets style='margin-left:.45in'><span style='font-size:7.5pt;
-font-family:Symbol;color:windowtext'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><span style='font-size:10.5pt;color:windowtext'>Synced the domain
-to Microsoft Entra ID with Entra Cloud Sync and hybrid joined the Windows 11
-client.</span></p>
-
-<p class=Bullets style='margin-left:.45in'><span style='font-size:7.5pt;
-font-family:Symbol;color:windowtext'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><span style='font-size:10.5pt;color:windowtext'>Enrolled the
-client in Intune, built a compliance policy, a Conditional Access policy, and
-set up SSO to Salesforce.</span></p>
-
-<p class=Bullets style='margin-left:0in;text-indent:0in'><span
-style='color:windowtext'>&nbsp;</span></p>
-
-<p class=MsoNormal style='line-height:115%'><b><span style='font-size:10.5pt;
-line-height:115%;font-family:"Calibri",sans-serif'>Azure Static Website
-Deployment</span></b><span style='font-size:10.5pt;line-height:115%;font-family:
-"Calibri",sans-serif'>,</span><span style='font-size:10.5pt;line-height:115%;
-font-family:"Calibri",sans-serif'> Personal Project                                                             </span><a
-href="https://github.com/davidha145/Static-Website"><span style='font-size:
-10.5pt;line-height:115%;font-family:"Calibri",sans-serif;color:windowtext;
-text-decoration:none'>github.com/davidha145/Static-Website</span></a></p>
-
-<p class=Bullets style='margin-left:.45in'><span style='font-size:7.5pt;
-font-family:Symbol;color:windowtext'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><span style='font-size:10.5pt;color:windowtext'>Hosted a static
-resume website using Azure Storage with a custom domain (</span><span
-style='color:windowtext'><a href="https://www.davidha.fyi/"><span
-style='font-size:10.5pt;color:windowtext;text-decoration:none'>davidha.fyi</span></a></span><span
-style='font-size:10.5pt;color:windowtext'>) and utilized Cloudflare for its
-DNS, CDN, Turnstile, and HTTPS features.</span></p>
-
-<p class=Bullets style='margin-left:.45in'><span style='font-size:7.5pt;
-font-family:Symbol;color:windowtext'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><span style='font-size:10.5pt;color:windowtext'>Set up Azure
-Service Health to alert for outages and Azure Application Insights to monitor
-for site downtime.</span></p>
-
-<p class=Bullets style='margin-left:.45in'><span style='font-size:7.5pt;
-font-family:Symbol;color:windowtext'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><span style='font-size:10.5pt;color:windowtext'>Built a CI/CD
-pipeline using GitHub Actions that deploys HTML and CSS file changes to the
-Azure Storage Account container and purges the Cloudflare cache.</span></p>
-
-<p class=Bullets style='margin-left:0in;text-indent:0in'><span
-style='color:windowtext'>&nbsp;</span></p>
-
-<div style='border:none;border-bottom:solid black 1.0pt;padding:0in 0in 1.0pt 0in'>
-
-<h1 style='margin:0in;margin-bottom:.0001pt;border:none;padding:0in'><span
-style='font-size:12.0pt;font-family:"Calibri",sans-serif;font-weight:normal'>EDUCATION</span></h1>
-
-</div>
-
-<p class=MsoNormal><b><span style='font-size:10.5pt;font-family:"Calibri",sans-serif'>&nbsp;</span></b></p>
-
-<p class=MsoNormal style='line-height:115%'><b><span style='font-size:10.5pt;
-line-height:115%;font-family:"Calibri",sans-serif'>Sam Houston State University</span></b><span
-style='font-size:10.5pt;line-height:115%;font-family:"Calibri",sans-serif'> – Bachelor
-of Science in Criminal Justice                                                                                May
-2018</span></p>
-
-<p class=MsoNormal style='line-height:115%'><span style='font-size:10.5pt;
-line-height:115%;font-family:"Calibri",sans-serif'>&nbsp;</span></p>
-
-<div style='border:none;border-bottom:solid black 1.0pt;padding:0in 0in 1.0pt 0in'>
-
-<h1 style='margin:0in;margin-bottom:.0001pt;border:none;padding:0in'><span
-style='font-size:12.0pt;font-family:"Calibri",sans-serif;font-weight:normal'>SKILLS</span></h1>
-
-</div>
-
-<p class=Bullets style='margin-left:0in;text-indent:0in'><span
-style='font-size:10.5pt;color:windowtext'>&nbsp;</span></p>
-
-<p class=Bullets style='margin-left:.45in'><span style='font-size:7.5pt;
-font-family:Symbol;color:windowtext'>·<span style='font:7.0pt "Times New Roman"'>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-</span></span><span style='font-size:10.5pt;color:windowtext'>Microsoft 365, Azure,
-SCCM, Windows Autopilot, Entra ID, Veeam, Intune, PowerShell, VMware, Windows 10/11,
-Active Directory, GPO, Bomgar, Zoom</span></p>
-
-</div>
-
+<section>
+  <h2>SKILLS</h2>
+  <ul>
+    <li>Microsoft 365, Azure, SCCM, Windows Autopilot, Entra ID, Veeam, Intune, PowerShell, VMware, Windows 10/11, Active Directory, GPO, Bomgar, Zoom</li>
+  </ul>
+</section>
+</main>
 </body>
-
 </html>
