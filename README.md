@@ -81,4 +81,5 @@ b. Created the API token in Cloudflare for the automated cache purge.
 
 <img width="1704" height="704" alt="Screenshot 2026-12-26 173344" src="https://github.com/user-attachments/assets/8116f8f9-8783-4979-9185-5edccad635a0" />
 c. Created the action in Github, ran the workflow manually, and show a green check mark for success.
+ Alot of good information here that helped me [Use GitHub Actions workflow to deploy your static website in Azure Storage](https://learn.microsoft.com/en-us/azure/storage/blobs/storage-blobs-static-site-github-actions?tabs=openid)
 
