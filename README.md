@@ -40,9 +40,12 @@ a. Exported my Resume as a HTML file and used AI to create a CSS to replicate th
 <img width="1689" height="1213" alt="Screenshot 2026-12-13 233418" src="https://github.com/user-attachments/assets/22357f53-dfd1-42f2-b98d-f994603111cf" />
 <img width="1685" height="1001" alt="image" src="https://github.com/user-attachments/assets/cd3a902c-9792-4c52-87b4-96ba853751c2" />
 
- a. Purchased a domain and created the DNS records. CNAME to point the Azure domain name to [www.davidha.fyi](https://www.davidha.fyi) and an A record so davidha.fyi can be entered without the www . Both records are proxied to take advantage of Cloudflare's caching and performance, set SSL to strict, and enabled Cloudflare Turnstile to help filter out bots.
+ a. Purchased a domain and created the DNS records. CNAME to point the Azure domain name to [www.davidha.fyi](https://www.davidha.fyi) and an A record so davidha.fyi can be entered without the www . Both records are proxied to take advantage of Cloudflare's caching and performance, set SSL to strict, and enabled Cloudflare Turnstile (Cloudflare's captcha-alternative) to help filter out bots.
  
    **(Why I chose Cloudflare over Azure Front Door was mainly due to cost. Azure Front Door is approx. $35/month while Cloudflare has a free tier. Perfect for home lab project like mine.)**
+   
+   (An issue a ran into was that Azure couldn't verify the domain. I double-checked the CNAME DNS record for any typos but it was fine. Turns out the fix was to change the CNAME record's proxy status from "proxied" to "DNS Only". With it set to proxied Cloudflare was hiding the real CNAME so Azure could never verify. Once set to DNS Only and giving it a few minutes, Azure could then verify and I then was able to change it back to proxied.)
+
  
 <img width="1685" height="1046" alt="Screenshot 2026-12-13 233513" src="https://github.com/user-attachments/assets/f939b3d8-421b-4366-a062-8cb087a4a03c" />
 
@@ -51,6 +54,10 @@ a. Exported my Resume as a HTML file and used AI to create a CSS to replicate th
 <img width="1710" height="1427" alt="Screenshot 2026-12-18 202249" src="https://github.com/user-attachments/assets/6beaa2c4-f16d-41de-869f-0bf3a20b0d50" />
 
 c. Custom domain works and the Resume is appearing properly.
+
+<img width="1217" height="326" alt="image" src="https://github.com/user-attachments/assets/8d504834-7f96-41f0-9434-7205ba389095" />
+
+d. **12/28/26 Update**. I was seeing a decent amount of traffic coming from Europe and Asia so I created a WAF security rule to block all connections outside the U.S. Tested on a separate device by connecting to a VPN server outside the U.S. Shows blocked on the device and you can see that one security event was logged. 
 
 ---
 
@@ -64,8 +71,6 @@ c. Custom domain works and the Resume is appearing properly.
 a. Now the availability monitoring is turned on, changed the URL to test and confirmed the alerts are working. Changed back the URL and received the notification that it has been resolved.
  
 b. [www.davidha.fyi](https://www.davidha.fyi)
-
-c. An issue a ran into was on step 2a, Azure couldn't verify the domain. I double-checked the CNAME DNS record for any typos but it was fine. Turns out the fix was to change the CNAME record's proxy status from "proxied" to "DNS Only". With it set to proxied Cloudflare was hiding the real CNAME so Azure could never verify. Once set to DNS Only and giving it a few minutes, Azure could then verify and I then was able to change it back to proxied.
 
 ---
 
