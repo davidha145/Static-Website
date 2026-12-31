@@ -57,8 +57,11 @@ c. Custom domain works and the Resume is appearing properly.
 
 <img width="1217" height="326" alt="image" src="https://github.com/user-attachments/assets/8d504834-7f96-41f0-9434-7205ba389095" />
 
-d. **12/28/26 Update**. I was seeing a decent amount of traffic coming from Europe and Asia so I created a WAF security rule to block all connections outside the U.S. Tested on a separate device by connecting to a VPN server outside the U.S. Shows blocked on the device and you can see that one security event was logged. 
+d. **12/28/26 Update**. I was seeing a decent amount of traffic coming from Europe and Asia so I created a WAF security rule to block all connections outside the U.S. Tested on a separate device by connecting to a VPN server outside the U.S. Shows blocked on the device and you can see that one security event was logged.
 
+<img width="2666" height="1235" alt="image" src="https://github.com/user-attachments/assets/dcd06ec9-3ee8-47e2-8fd9-7c9f0d1b00cc" />
+
+e. A lot of traffic getting block outside of the U.S. I imagine majority of this traffic are just bots scraping the web. 
 ---
 
 ## 3. Monitoring setup and final thoughts
