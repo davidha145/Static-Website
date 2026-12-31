@@ -62,6 +62,7 @@ d. **12/28/26 Update**. I was seeing a decent amount of traffic coming from Euro
 <img width="2666" height="1235" alt="image" src="https://github.com/user-attachments/assets/dcd06ec9-3ee8-47e2-8fd9-7c9f0d1b00cc" />
 
 e. A lot of traffic getting block outside of the U.S. I imagine majority of this traffic are just bots scraping the web. 
+
 ---
 
 ## 3. Monitoring setup and final thoughts
